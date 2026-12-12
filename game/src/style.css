@@ -1,0 +1,27 @@
+/* Kitsunebi — The Foxfire Shrine: page chrome around the canvas stage. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #070b1d radial-gradient(1200px 700px at 50% 30%, #16204a 0%, #070b1d 62%);
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f3e9d2;
+  overflow: hidden;
+}
+#stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #0b1026;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(243, 233, 210, 0.14);
+  cursor: crosshair;
+}
+#fallback { display: none; }
